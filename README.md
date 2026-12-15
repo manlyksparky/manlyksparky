@@ -20,8 +20,7 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
 
 ---
 
-<h3 align="center">Things I've built</h3>
-<p align="center"><sub><em>Ideas I couldn’t leave as ideas</em></sub></p>
+<h3 align="center">Things I've built<br><sub><em>Ideas I couldn’t leave as ideas</em></sub></h3>
 
 <table>
 <tr>
