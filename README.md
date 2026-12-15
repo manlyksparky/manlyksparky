@@ -20,7 +20,13 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
 
 ---
 
-<h3 align="center">Things I've built<br><sub><em>Ideas I couldn’t leave as ideas</em></sub></h3>
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/built-heading-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/built-heading.svg" />
+    <img src="assets/built-heading.svg" alt="Things I've built. Ideas I couldn’t leave as ideas." width="360" />
+  </picture>
+</h3>
 
 <table>
 <tr>

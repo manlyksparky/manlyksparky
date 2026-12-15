@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="52" viewBox="0 0 360 52" role="img" aria-label="Things I've built. Ideas I couldn’t leave as ideas.">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="180" y="21" font-size="20" font-weight="600" fill="#f0f6fc">Things I've built</text>
+    <text x="180" y="44" font-size="13" font-weight="400" font-style="italic" fill="#9198a1">Ideas I couldn’t leave as ideas</text>
+  </g>
+</svg>
