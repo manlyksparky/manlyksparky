@@ -1,7 +1,6 @@
 <img src="assets/header.svg" alt="Victor Adeyemo. Product designer who codes." width="100%" />
 
 <p align="center">
-  <a href="https://victoradeyemo.com/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/adeyemo-victor/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://substack.com/@victorverse"><b>Substack</b></a> &nbsp;·&nbsp;
   <a href="https://adplist.org/mentors/victor-adeyemo"><b>ADPList</b></a>
