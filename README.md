@@ -22,6 +22,7 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
 ---
 
 <h3 align="center">Things I've built</h3>
+<p align="center"><sub><em>Ideas I couldn’t leave as ideas</em></sub></p>
 
 <table>
 <tr>
@@ -74,4 +75,4 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/manlyksparky/manlyksparky/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
-<p align="center"><sub>Product Designer at Bokun, a Tripadvisor company. London. Off the clock: games, galleries and side projects.</sub></p>
+<p align="center"><sub>Product Designer at Bokun, a Tripadvisor company. London. Off the clock: games, art galleries and side projects.</sub></p>
