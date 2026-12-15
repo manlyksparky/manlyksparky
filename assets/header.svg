@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Victor Adeyemo. Product designer who codes. London, Product Designer at Bokun, a Tripadvisor company.">
+  <style>
+    .sans { font-family: Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    /* the camera: rests on a page, then travels to the next, like the site's world */
+    .cam { animation: travel 14s cubic-bezier(0.32, 0.08, 0.24, 1) infinite; }
+    @keyframes travel {
+      0%, 19%   { transform: translate(0px, 0px); }
+      25%, 44%  { transform: translate(192px, 0px); }
+      50%, 69%  { transform: translate(192px, 132px); }
+      75%, 94%  { transform: translate(0px, 132px); }
+      100%      { transform: translate(0px, 0px); }
+    }
+    /* the boot mark: the site's pulsing orange line */
+    .mark { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cam, .mark { animation: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="80%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#e65f2e" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#e65f2e" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="18" /></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="#11151b" />
+    <rect width="1200" height="340" fill="url(#glow)" />
+
+    <!-- name, set in Maroon and converted to outlines (GitHub does not load web fonts) -->
+    <path transform="translate(64 136)" fill="#e8ecf1" d="M25.6 -9.6 43.2 -53.2H45.7L23.8 0.4H23.6L1.1 -53.2H7.8ZM51.4 -41.8H57.5V0H51.4ZM50.6 -54Q50.6 -55.5 51.7 -56.6Q52.8 -57.8 54.4 -57.8Q56 -57.8 57.1 -56.6Q58.2 -55.5 58.2 -54Q58.2 -52.4 57.1 -51.3Q56 -50.2 54.4 -50.2Q52.8 -50.2 51.7 -51.3Q50.6 -52.4 50.6 -54ZM102.3 -5.5Q99.3 -2.7 95.3 -1Q91.3 0.8 86.7 0.8Q82.1 0.8 78.1 -1Q74 -2.7 71 -5.6Q68 -8.5 66.3 -12.5Q64.5 -16.4 64.5 -20.9Q64.5 -25.4 66.3 -29.3Q68 -33.3 71 -36.2Q74 -39.1 78.1 -40.9Q82.1 -42.6 86.7 -42.6Q91.3 -42.6 95.2 -40.9Q99.2 -39.2 102.2 -36.3L97.5 -31.8Q94.5 -34.7 91.1 -36.4Q87.7 -38.2 84.4 -38.6Q81 -39 78 -38.1Q74.9 -37.2 72.7 -35Q70.5 -32.7 69.5 -29.6Q68.6 -26.5 69 -23.1Q69.4 -19.8 71.1 -16.4Q72.8 -13 75.8 -10Q78.7 -7.1 82 -5.4Q85.3 -3.7 88.7 -3.3Q92 -2.8 95 -3.6Q98.1 -4.5 100.5 -6.7ZM114.7 -39.9V-13.4Q114.7 -8.1 116.9 -5.2Q119.2 -2.4 123.5 -2.4Q129.6 -2.4 132.1 -7.1L133.2 -6.3Q129.7 0.8 121.8 0.8Q118.8 0.8 116.4 -0.2Q113.9 -1.2 112.1 -3Q110.4 -4.7 109.4 -7.1Q108.4 -9.5 108.4 -12.4V-49.2L114.5 -51.5V-42H130.7V-39.9ZM137.6 -20.9Q137.6 -25.4 139.3 -29.3Q141.1 -33.3 144.1 -36.2Q147.1 -39.1 151.1 -40.9Q155.1 -42.6 159.8 -42.6Q164.3 -42.6 168.3 -40.9Q172.4 -39.1 175.4 -36.2Q178.4 -33.3 180.1 -29.3Q181.9 -25.4 181.9 -20.9Q181.9 -16.4 180.1 -12.5Q178.4 -8.5 175.4 -5.6Q172.4 -2.7 168.3 -1Q164.3 0.8 159.8 0.8Q155.1 0.8 151.1 -1Q147.1 -2.7 144.1 -5.6Q141.1 -8.5 139.3 -12.5Q137.6 -16.4 137.6 -20.9ZM148.8 -10Q151.8 -7.1 155.2 -5.4Q158.6 -3.6 162 -3.2Q165.3 -2.8 168.4 -3.7Q171.5 -4.6 173.8 -7Q176.1 -9.3 177 -12.3Q177.8 -15.4 177.4 -18.7Q177 -22 175.3 -25.4Q173.6 -28.8 170.6 -31.8Q167.7 -34.7 164.2 -36.4Q160.8 -38.2 157.5 -38.6Q154.1 -39 151 -38.1Q148 -37.2 145.8 -35Q143.5 -32.7 142.6 -29.6Q141.7 -26.5 142 -23.1Q142.4 -19.8 144.1 -16.4Q145.8 -13 148.8 -10ZM213.7 -35Q211.8 -36.3 209.6 -36.8Q207.5 -37.3 205.4 -37.3Q202 -37.3 199.3 -36.1Q196.5 -34.9 193.9 -31.5L193.3 -33.5Q195.9 -37.8 200 -40.2Q204.1 -42.6 208.4 -42.6Q210.1 -42.6 212 -42.2Q213.9 -41.8 215.8 -40.9ZM188.9 -41.8H195V0H188.9ZM253.8 -10.7Q253.8 -12.5 255.1 -13.7Q256.4 -15 258.2 -15Q259.9 -15 261.2 -13.7Q262.4 -12.5 262.4 -10.7Q262.4 -9 261.2 -7.7Q259.9 -6.4 258.2 -6.4Q256.4 -6.4 255.1 -7.7Q253.8 -9 253.8 -10.7ZM258 -43.8 239.4 0H237.2L259.8 -53.6H260.1L283.6 0H277.1ZM317.3 0V-57H323.4V0ZM287.3 -20.9Q287.3 -25.6 288.7 -29.6Q290.2 -33.5 292.7 -36.4Q295.3 -39.3 298.8 -40.9Q302.3 -42.6 306.4 -42.6Q310.2 -42.6 313.3 -41.2Q316.5 -39.8 318.5 -37.4V-34.9Q316.2 -37.6 313.7 -38.9Q311.1 -40.2 308 -40.2Q304.8 -40.2 302.1 -38.8Q299.4 -37.4 297.5 -34.8Q295.6 -32.3 294.6 -28.7Q293.6 -25.2 293.6 -20.9Q293.6 -16.6 294.6 -13Q295.6 -9.5 297.5 -7Q299.4 -4.4 302.1 -3Q304.8 -1.6 308 -1.6Q314 -1.6 318.5 -6.9V-4.4Q316.5 -2 313.3 -0.6Q310.2 0.8 306.4 0.8Q302.3 0.8 298.8 -0.9Q295.3 -2.5 292.7 -5.4Q290.2 -8.3 288.7 -12.2Q287.3 -16.2 287.3 -20.9ZM338.7 -35.1Q336.4 -32.8 335.4 -29.6Q334.5 -26.5 334.9 -23.1Q335.3 -19.8 337 -16.4Q338.7 -13 341.7 -10Q344.4 -7.3 348 -5.6Q351.5 -4 355.1 -3.5Q358.6 -3 362 -3.8Q365.4 -4.6 367.9 -6.7L369 -5.5Q366.1 -2.6 361.8 -0.9Q357.4 0.8 352.6 0.8Q348 0.8 344 -1Q339.9 -2.7 336.9 -5.6Q333.9 -8.5 332.2 -12.5Q330.4 -16.4 330.4 -20.9Q330.4 -25.4 332.2 -29.3Q333.9 -33.3 336.8 -36.2Q339.8 -39.1 343.8 -40.9Q347.9 -42.6 352.5 -42.6Q358 -42.6 362.3 -40Q366.6 -37.4 369.1 -33.1L339.3 -9.1L337.7 -10.6L363.4 -31.5Q360.4 -34.5 357 -36.3Q353.7 -38.1 350.4 -38.6Q347.1 -39.1 344.1 -38.2Q341 -37.4 338.7 -35.1ZM380.9 15.2 405.9 -41.8H408L383 15.2ZM388.6 1.5 372.9 -41.8H379.1L391.6 -6.8ZM419.6 -35.1Q417.2 -32.8 416.3 -29.6Q415.3 -26.5 415.8 -23.1Q416.2 -19.8 417.9 -16.4Q419.6 -13 422.6 -10Q425.3 -7.3 428.8 -5.6Q432.4 -4 435.9 -3.5Q439.5 -3 442.9 -3.8Q446.3 -4.6 448.8 -6.7L449.8 -5.5Q447 -2.6 442.6 -0.9Q438.3 0.8 433.5 0.8Q428.9 0.8 424.8 -1Q420.8 -2.7 417.8 -5.6Q414.8 -8.5 413.1 -12.5Q411.3 -16.4 411.3 -20.9Q411.3 -25.4 413 -29.3Q414.7 -33.3 417.7 -36.2Q420.7 -39.1 424.7 -40.9Q428.7 -42.6 433.4 -42.6Q438.8 -42.6 443.2 -40Q447.5 -37.4 449.9 -33.1L420.1 -9.1L418.6 -10.6L444.2 -31.5Q441.3 -34.5 437.9 -36.3Q434.6 -38.1 431.3 -38.6Q428 -39.1 424.9 -38.2Q421.9 -37.4 419.6 -35.1ZM457.5 -41.8H463.6V0H457.5ZM485.5 -27.1Q485.5 -32.2 482.8 -35.5Q480 -38.7 475.5 -38.7Q471.7 -38.7 468.7 -37.5Q465.7 -36.3 462.8 -33.7H461Q464.4 -38 468.7 -40.3Q472.9 -42.6 477.9 -42.6Q484.5 -42.6 488 -38.7Q491.6 -34.8 491.6 -27.9V0H485.5ZM513.5 -27.1Q513.5 -32.2 510.7 -35.5Q508 -38.7 503.4 -38.7Q499.5 -38.7 496.6 -37.5Q493.6 -36.3 490.7 -33.7H488.5Q491.9 -38 496.3 -40.3Q500.7 -42.6 505.7 -42.6Q508.8 -42.6 511.4 -41.5Q513.9 -40.4 515.7 -38.5Q517.6 -36.6 518.5 -33.9Q519.5 -31.2 519.5 -27.9V0H513.5ZM526.2 -20.9Q526.2 -25.4 528 -29.3Q529.7 -33.3 532.7 -36.2Q535.7 -39.1 539.8 -40.9Q543.8 -42.6 548.4 -42.6Q553 -42.6 557 -40.9Q561 -39.1 564 -36.2Q567 -33.3 568.8 -29.3Q570.5 -25.4 570.5 -20.9Q570.5 -16.4 568.8 -12.5Q567 -8.5 564 -5.6Q561 -2.7 557 -1Q553 0.8 548.4 0.8Q543.8 0.8 539.8 -1Q535.7 -2.7 532.7 -5.6Q529.7 -8.5 528 -12.5Q526.2 -16.4 526.2 -20.9ZM537.5 -10Q540.4 -7.1 543.9 -5.4Q547.3 -3.6 550.6 -3.2Q554 -2.8 557 -3.7Q560.1 -4.6 562.5 -7Q564.8 -9.3 565.6 -12.3Q566.5 -15.4 566.1 -18.7Q565.7 -22 564 -25.4Q562.2 -28.8 559.3 -31.8Q556.3 -34.7 552.9 -36.4Q549.5 -38.2 546.1 -38.6Q542.8 -39 539.7 -38.1Q536.6 -37.2 534.4 -35Q532.2 -32.7 531.2 -29.6Q530.3 -26.5 530.7 -23.1Q531.1 -19.8 532.8 -16.4Q534.5 -13 537.5 -10Z" />
+    <rect class="mark" x="64" y="164" width="96" height="3" rx="1.5" fill="#e65f2e" />
+    <text x="64" y="222" class="sans" font-size="30" fill="#e8ecf1">Product designer who codes.</text>
+    <text x="64" y="268" class="mono" font-size="13" letter-spacing="2" fill="#e8ecf1" fill-opacity="0.6">LONDON&#160;&#160;&#183;&#160;&#160;PRODUCT DESIGNER AT BOKUN, A TRIPADVISOR COMPANY</text>
+
+    <!-- the site map: four pages in a 2x2 world -->
+    <g>
+      <rect x="768" y="46" width="176" height="116" rx="8" fill="#e8ecf1" fill-opacity="0.05" stroke="#e8ecf1" stroke-opacity="0.14" />
+      <text x="782" y="70" class="mono" font-size="9.5" letter-spacing="1.4" fill="#e8ecf1" fill-opacity="0.6">SELECTED WORK</text>
+      <rect x="782" y="99" width="34" height="34" rx="4" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="824" y="93" width="46" height="46" rx="4" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="878" y="99" width="34" height="34" rx="4" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="960" y="46" width="176" height="116" rx="8" fill="#e8ecf1" fill-opacity="0.05" stroke="#e8ecf1" stroke-opacity="0.14" />
+      <text x="974" y="70" class="mono" font-size="9.5" letter-spacing="1.4" fill="#e8ecf1" fill-opacity="0.6">ABOUT</text>
+      <rect x="974" y="88" width="120" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="103" width="148" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="118" width="132" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="133" width="84" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="768" y="178" width="176" height="116" rx="8" fill="#e8ecf1" fill-opacity="0.05" stroke="#e8ecf1" stroke-opacity="0.14" />
+      <text x="782" y="202" class="mono" font-size="9.5" letter-spacing="1.4" fill="#e8ecf1" fill-opacity="0.6">PLAYGROUND</text>
+      <rect x="782" y="218" width="26" height="16" rx="3" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="816" y="223" width="96" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="782" y="240" width="26" height="16" rx="3" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="816" y="245" width="74" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="782" y="262" width="26" height="16" rx="3" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="816" y="267" width="110" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="960" y="178" width="176" height="116" rx="8" fill="#e8ecf1" fill-opacity="0.05" stroke="#e8ecf1" stroke-opacity="0.14" />
+      <text x="974" y="202" class="mono" font-size="9.5" letter-spacing="1.4" fill="#e8ecf1" fill-opacity="0.6">CURATED FINDS</text>
+      <rect x="974" y="218" width="30" height="12" rx="6" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="1010" y="218" width="44" height="12" rx="6" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="1060" y="218" width="38" height="12" rx="6" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="244" width="140" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="258" width="112" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+      <rect x="974" y="272" width="126" height="5" rx="2.5" fill="#e8ecf1" fill-opacity="0.12" />
+    </g>
+    <rect class="cam" x="763" y="41" width="186" height="126" rx="12" fill="#e65f2e" fill-opacity="0.06" stroke="#e65f2e" stroke-width="2" />
+  </g>
+</svg>
