@@ -53,7 +53,13 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
   <br><br>
   <a href="https://flance.netlify.app/"><b>Live</b></a>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+  <a href="https://manlyksparky.github.io/design-dictionary/"><img src="assets/projects/design-dictionary.jpg" alt="Design dictionary" width="100%" /></a>
+  <h4>Design dictionary</h4>
+  An illustrated vocabulary for briefing designers, engineers and AI agents. 641 terms, each with a drawing, a plain definition and the loose wording it replaces, ready to copy into an agent's instructions.
+  <br><br>
+  <a href="https://manlyksparky.github.io/design-dictionary/"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/manlyksparky/design-dictionary">Code</a>
+</td>
 </tr>
 </table>
 
