@@ -53,13 +53,7 @@ Seven years on, I design growth and AI features at Bokun, a Tripadvisor company.
   <br><br>
   <a href="https://flance.netlify.app/"><b>Live</b></a>
 </td>
-<td width="50%" valign="top">
-  <a href="https://underpaint.app"><img src="assets/projects/underpaint.jpg" alt="Underpaint" width="100%" /></a>
-  <h4>Underpaint</h4>
-  A canvas for you and your agent. Design interfaces and interactive prototypes by hand or with your agent, with real HTML underneath to carry your layout and design decisions into code.
-  <br><br>
-  <a href="https://underpaint.app"><b>Live</b></a>
-</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
